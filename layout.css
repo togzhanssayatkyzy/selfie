@@ -1,0 +1,57 @@
+/* ===== Общая сетка ===== */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* ===== Центрирование контента ===== */
+.header,
+main,
+.footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ===== Шапка ===== */
+.header {
+    text-align: center;
+}
+
+/* Навигация */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+/* ===== Главная секция ===== */
+.intro {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+/* Картинка */
+.intro img {
+    width: 450px;
+    border-radius: 10px;
+}
+
+/* Текст */
+.intro-text {
+    max-width: 500px;
+}
+
+/* ===== Footer ===== */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+}
